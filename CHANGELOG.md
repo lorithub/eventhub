@@ -1,0 +1,1 @@
+- `2026-02-13` : style: harmonisation des couleurs et de la typographie
