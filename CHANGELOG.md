@@ -1,3 +1,4 @@
 - `2026-02-13` : style: harmonisation des couleurs et de la typographie
 - `2026-02-13` : feat: amélioration de la structure des données et des modèles
 - `2026-02-16` : feat: intégration des composants d'interface utilisateur
+- `2026-02-17` : documentss: mise à jour de la documentation technique et du README
