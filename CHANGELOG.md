@@ -3,3 +3,4 @@
 - `2026-02-16` : feat: intégration des composants d'interface utilisateur
 - `2026-02-17` : documentss: mise à jour de la documentation technique et du README
 - `2026-02-17` : changement: optimisation de la logique métier et du routage
+- `2026-02-18` : changement: optimisation de la logique métier et du routage
