@@ -5,3 +5,4 @@
 - `2026-02-17` : changement: optimisation de la logique métier et du routage
 - `2026-02-18` : changement: optimisation de la logique métier et du routage
 - `2026-02-18` : changement: nettoyage du code et découpage des fonctions
+- `2026-02-18` : changement: nettoyage du code et découpage des fonctions
