@@ -7,3 +7,4 @@
 - `2026-02-18` : changement: nettoyage du code et découpage des fonctions
 - `2026-02-18` : changement: nettoyage du code et découpage des fonctions
 - `2026-02-19` : changement: nettoyage du code et découpage des fonctions
+- `2026-02-19` : style: harmonisation des couleurs et de la typographie
