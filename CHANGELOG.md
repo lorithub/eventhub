@@ -9,3 +9,4 @@
 - `2026-02-19` : changement: nettoyage du code et découpage des fonctions
 - `2026-02-19` : style: harmonisation des couleurs et de la typographie
 - `2026-02-19` : documentss: ajout des notes d'architecture et d'installation
+- `2026-02-21` : changement: ajustement de la validation des entrées
