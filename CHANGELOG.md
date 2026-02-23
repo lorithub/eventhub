@@ -12,3 +12,4 @@
 - `2026-02-21` : changement: ajustement de la validation des entrées
 - `2026-02-21` : changement: nettoyage du code et découpage des fonctions
 - `2026-02-22` : documentss: ajout des notes d'architecture et d'installation
+- `2026-02-23` : test: validation des cas limites et gestion des erreurs
