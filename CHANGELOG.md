@@ -14,3 +14,4 @@
 - `2026-02-22` : documentss: ajout des notes d'architecture et d'installation
 - `2026-02-23` : test: validation des cas limites et gestion des erreurs
 - `2026-02-27` : test: validation des cas limites et gestion des erreurs
+- `2026-03-01` : changement: optimisation de la logique métier et du routage
