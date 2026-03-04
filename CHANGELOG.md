@@ -18,3 +18,4 @@
 - `2026-03-01` : test: ajout et vérification des scénarios de test
 - `2026-03-01` : feat: intégration des composants d'interface utilisateur
 - `2026-03-04` : style: amélioration de la mise en page et du rendu responsive
+- `2026-03-04` : documentss: ajout des notes d'architecture et d'installation
