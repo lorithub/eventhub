@@ -21,3 +21,4 @@
 - `2026-03-04` : documentss: ajout des notes d'architecture et d'installation
 - `2026-03-05` : feat: amélioration de la structure des données et des modèles
 - `2026-03-05` : test: validation des cas limites et gestion des erreurs
+- `2026-03-05` : feat: amélioration de la structure des données et des modèles
