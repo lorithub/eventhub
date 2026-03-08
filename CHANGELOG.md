@@ -23,3 +23,4 @@
 - `2026-03-05` : test: validation des cas limites et gestion des erreurs
 - `2026-03-05` : feat: amélioration de la structure des données et des modèles
 - `2026-03-08` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-03-08` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
