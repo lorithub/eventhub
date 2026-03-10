@@ -25,3 +25,4 @@
 - `2026-03-08` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-03-08` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-03-08` : documentss: ajout des notes d'architecture et d'installation
+- `2026-03-10` : feat: intégration des composants d'interface utilisateur
