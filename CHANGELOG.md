@@ -28,3 +28,4 @@
 - `2026-03-10` : feat: intégration des composants d'interface utilisateur
 - `2026-03-10` : style: amélioration de la mise en page et du rendu responsive
 - `2026-03-11` : documentss: ajout des notes d'architecture et d'installation
+- `2026-03-11` : style: amélioration de la mise en page et du rendu responsive
