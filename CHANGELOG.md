@@ -32,3 +32,4 @@
 - `2026-03-11` : documentss: ajout des notes d'architecture et d'installation
 - `2026-03-20` : feat: amélioration de la structure des données et des modèles
 - `2026-03-20` : test: ajout et vérification des scénarios de test
+- `2026-03-20` : style: amélioration de la mise en page et du rendu responsive
