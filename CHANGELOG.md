@@ -38,3 +38,4 @@
 - `2026-03-23` : style: amélioration de la mise en page et du rendu responsive
 - `2026-03-26` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-03-26` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-03-26` : documentss: mise à jour de la documentation technique et du README
