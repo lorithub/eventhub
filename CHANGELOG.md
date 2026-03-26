@@ -37,3 +37,4 @@
 - `2026-03-23` : style: harmonisation des couleurs et de la typographie
 - `2026-03-23` : style: amélioration de la mise en page et du rendu responsive
 - `2026-03-26` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-03-26` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
