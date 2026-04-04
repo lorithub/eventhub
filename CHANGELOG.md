@@ -41,3 +41,4 @@
 - `2026-03-26` : documentss: mise à jour de la documentation technique et du README
 - `2026-03-28` : style: amélioration de la mise en page et du rendu responsive
 - `2026-03-29` : test: validation des cas limites et gestion des erreurs
+- `2026-04-04` : style: amélioration de la mise en page et du rendu responsive
