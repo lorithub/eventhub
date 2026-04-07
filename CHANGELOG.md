@@ -46,3 +46,4 @@
 - `2026-04-04` : feat: intégration des composants d'interface utilisateur
 - `2026-04-05` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-04-05` : changement: nettoyage du code et découpage des fonctions
+- `2026-04-07` : changement: ajustement de la validation des entrées
