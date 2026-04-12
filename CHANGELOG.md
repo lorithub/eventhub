@@ -48,3 +48,4 @@
 - `2026-04-05` : changement: nettoyage du code et découpage des fonctions
 - `2026-04-07` : changement: ajustement de la validation des entrées
 - `2026-04-07` : changement: nettoyage du code et découpage des fonctions
+- `2026-04-12` : changement: optimisation de la logique métier et du routage
