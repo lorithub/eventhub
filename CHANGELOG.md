@@ -52,3 +52,4 @@
 - `2026-04-12` : changement: optimisation de la logique métier et du routage
 - `2026-04-12` : documentss: ajout des notes d'architecture et d'installation
 - `2026-04-14` : test: validation des cas limites et gestion des erreurs
+- `2026-04-14` : changement: optimisation de la logique métier et du routage
