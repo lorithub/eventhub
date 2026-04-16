@@ -54,3 +54,4 @@
 - `2026-04-14` : test: validation des cas limites et gestion des erreurs
 - `2026-04-14` : changement: optimisation de la logique métier et du routage
 - `2026-04-16` : changement: optimisation de la logique métier et du routage
+- `2026-04-16` : style: amélioration de la mise en page et du rendu responsive
