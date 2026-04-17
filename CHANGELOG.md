@@ -56,3 +56,4 @@
 - `2026-04-16` : changement: optimisation de la logique métier et du routage
 - `2026-04-16` : style: amélioration de la mise en page et du rendu responsive
 - `2026-04-17` : style: harmonisation des couleurs et de la typographie
+- `2026-04-17` : style: harmonisation des couleurs et de la typographie
