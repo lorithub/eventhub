@@ -65,3 +65,4 @@
 - `2026-04-23` : test: ajout et vérification des scénarios de test
 - `2026-04-23` : test: validation des cas limites et gestion des erreurs
 - `2026-04-24` : changement: optimisation de la logique métier et du routage
+- `2026-04-24` : changement: nettoyage du code et découpage des fonctions
