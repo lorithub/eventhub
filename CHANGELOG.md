@@ -68,3 +68,4 @@
 - `2026-04-24` : changement: nettoyage du code et découpage des fonctions
 - `2026-04-27` : changement: ajustement de la validation des entrées
 - `2026-04-27` : changement: optimisation de la logique métier et du routage
+- `2026-04-28` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
