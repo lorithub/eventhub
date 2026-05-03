@@ -70,3 +70,4 @@
 - `2026-04-27` : changement: optimisation de la logique métier et du routage
 - `2026-04-28` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-04-28` : documentss: mise à jour de la documentation technique et du README
+- `2026-05-03` : test: validation des cas limites et gestion des erreurs
