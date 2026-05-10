@@ -75,3 +75,4 @@
 - `2026-05-06` : test: ajout et vérification des scénarios de test
 - `2026-05-09` : documentss: mise à jour de la documentation technique et du README
 - `2026-05-10` : test: ajout et vérification des scénarios de test
+- `2026-05-10` : documentss: ajout des notes d'architecture et d'installation
