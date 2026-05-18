@@ -87,3 +87,4 @@
 - `2026-05-14` : changement: optimisation de la logique métier et du routage
 - `2026-05-15` : test: validation des cas limites et gestion des erreurs
 - `2026-05-15` : feat: amélioration de la structure des données et des modèles
+- `2026-05-18` : documentss: mise à jour de la documentation technique et du README
