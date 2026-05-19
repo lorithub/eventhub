@@ -90,3 +90,4 @@
 - `2026-05-18` : documentss: mise à jour de la documentation technique et du README
 - `2026-05-18` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-05-19` : test: validation des cas limites et gestion des erreurs
+- `2026-05-19` : documentss: ajout des notes d'architecture et d'installation
