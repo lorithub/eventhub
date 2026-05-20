@@ -91,3 +91,4 @@
 - `2026-05-18` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-05-19` : test: validation des cas limites et gestion des erreurs
 - `2026-05-19` : documentss: ajout des notes d'architecture et d'installation
+- `2026-05-20` : changement: optimisation de la logique métier et du routage
