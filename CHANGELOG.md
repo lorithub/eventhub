@@ -92,3 +92,4 @@
 - `2026-05-19` : test: validation des cas limites et gestion des erreurs
 - `2026-05-19` : documentss: ajout des notes d'architecture et d'installation
 - `2026-05-20` : changement: optimisation de la logique métier et du routage
+- `2026-05-20` : test: ajout et vérification des scénarios de test
