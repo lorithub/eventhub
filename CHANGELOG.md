@@ -94,3 +94,4 @@
 - `2026-05-20` : changement: optimisation de la logique métier et du routage
 - `2026-05-20` : test: ajout et vérification des scénarios de test
 - `2026-05-20` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
+- `2026-05-24` : style: amélioration de la mise en page et du rendu responsive
