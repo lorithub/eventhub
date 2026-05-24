@@ -96,3 +96,4 @@
 - `2026-05-20` : feat: ajout d'une nouvelle fonctionnalité sur le module principal
 - `2026-05-24` : style: amélioration de la mise en page et du rendu responsive
 - `2026-05-24` : feat: intégration des composants d'interface utilisateur
+- `2026-05-24` : feat: intégration des composants d'interface utilisateur
