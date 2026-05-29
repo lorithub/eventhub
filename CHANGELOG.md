@@ -98,3 +98,4 @@
 - `2026-05-24` : feat: intégration des composants d'interface utilisateur
 - `2026-05-24` : feat: intégration des composants d'interface utilisateur
 - `2026-05-28` : changement: ajustement de la validation des entrées
+- `2026-05-29` : feat: intégration des composants d'interface utilisateur
