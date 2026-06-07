@@ -103,3 +103,4 @@
 - `2026-06-01` : test: ajout et vérification des scénarios de test
 - `2026-06-01` : test: validation des cas limites et gestion des erreurs
 - `2026-06-03` : style: harmonisation des couleurs et de la typographie
+- `2026-06-07` : style: amélioration de la mise en page et du rendu responsive
