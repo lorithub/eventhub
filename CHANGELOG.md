@@ -109,3 +109,4 @@
 - `2026-06-08` : changement: nettoyage du code et découpage des fonctions
 - `2026-06-10` : feat: amélioration de la structure des données et des modèles
 - `2026-06-11` : changement: optimisation de la logique métier et du routage
+- `2026-06-11` : changement: ajustement de la validation des entrées
