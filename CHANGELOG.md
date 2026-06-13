@@ -111,3 +111,4 @@
 - `2026-06-11` : changement: optimisation de la logique métier et du routage
 - `2026-06-11` : changement: ajustement de la validation des entrées
 - `2026-06-13` : feat: intégration des composants d'interface utilisateur
+- `2026-06-13` : style: harmonisation des couleurs et de la typographie
