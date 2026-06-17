@@ -112,3 +112,4 @@
 - `2026-06-11` : changement: ajustement de la validation des entrées
 - `2026-06-13` : feat: intégration des composants d'interface utilisateur
 - `2026-06-13` : style: harmonisation des couleurs et de la typographie
+- `2026-06-17` : documentss: mise à jour de la documentation technique et du README
