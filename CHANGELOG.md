@@ -117,3 +117,4 @@
 - `2026-06-17` : test: ajout et vérification des scénarios de test
 - `2026-06-18` : changement: ajustement de la validation des entrées
 - `2026-06-18` : feat: amélioration de la structure des données et des modèles
+- `2026-06-20` : test: ajout et vérification des scénarios de test
