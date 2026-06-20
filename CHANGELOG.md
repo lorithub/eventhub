@@ -119,3 +119,4 @@
 - `2026-06-18` : feat: amélioration de la structure des données et des modèles
 - `2026-06-20` : test: ajout et vérification des scénarios de test
 - `2026-06-20` : test: validation des cas limites et gestion des erreurs
+- `2026-06-20` : changement: optimisation de la logique métier et du routage
