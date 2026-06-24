@@ -123,3 +123,4 @@
 - `2026-06-21` : feat: amélioration de la structure des données et des modèles
 - `2026-06-21` : test: validation des cas limites et gestion des erreurs
 - `2026-06-21` : feat: intégration des composants d'interface utilisateur
+- `2026-06-24` : changement: nettoyage du code et découpage des fonctions
