@@ -124,3 +124,4 @@
 - `2026-06-21` : test: validation des cas limites et gestion des erreurs
 - `2026-06-21` : feat: intégration des composants d'interface utilisateur
 - `2026-06-24` : changement: nettoyage du code et découpage des fonctions
+- `2026-06-24` : changement: optimisation de la logique métier et du routage
